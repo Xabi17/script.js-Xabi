@@ -1,0 +1,30 @@
+//Importe de información del formulario
+const form = document.getElementById('Formulario');
+
+// Agregar validación en el evento submit del formulario
+if (form) {
+    form.addEventListener('submit', function (pollo) {
+        //Eventlistener valida el formulario y genera una alerta si algún campo está vacío, evitando que el formulario se envíe
+        const nombre = document.getElementById('nombre').value.trim();
+        const correo = document.getElementById('email').value.trim();
+        const password = document.getElementById('password').value.trim();
+        //declaración de variables para cada campo del formulario, utilizando trim() para eliminar espacios en blanco
+        if (nombre === '' || correo === '' || password === '' || carnet === '') {
+            alert('Por favor, complete todos los campos del formulario.');
+            pollo.preventDefault();
+            return false; // Evita que el formulario se envíe
+        } else {
+            alert('Formulario enviado correctamente.');
+            return true; // Permite que el formulario se envíe si todos los campos están completos
+        }
+        if (nombre === '' && correo === '' && password === '') {
+            //Conjunción ^
+        }
+
+        if (nombre != '') {
+            //negación !
+            alert('El campo nombre no puede estar vacío.');
+        }
+    });
+}
+
